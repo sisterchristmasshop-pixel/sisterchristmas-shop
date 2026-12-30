@@ -1,0 +1,295 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fffaf5;
+  color: #222;
+}
+
+/* HEADER */
+header {
+  background: white;
+  color: #800000;
+  padding: 15px 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 12px #00000015;
+}
+
+header h1 {
+  color: #b00000;
+  font-size: 27px;
+}
+
+header p {
+  display: none;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  color: #750000;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+nav a:hover {
+  background: #b00000;
+  color: gold;
+}
+
+/* CHRISTMAS HERO */
+#home {
+  background:
+    radial-gradient(circle at top right, #ffcf4a55, transparent 35%),
+    linear-gradient(120deg, #790000, #d00000, #a00000);
+  color: white;
+  text-align: left;
+  padding: 90px 8%;
+  border-radius: 12px;
+  margin: 15px;
+}
+
+#home h2 {
+  color: gold;
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+#home p {
+  font-size: 20px;
+}
+
+#home a {
+  display: inline-block;
+  background: gold;
+  color: #790000;
+  padding: 15px 30px;
+  margin-top: 25px;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+  padding: 35px 4%;
+  text-align: center;
+}
+
+section h2 {
+  color: #900000;
+  margin-bottom: 25px;
+  font-size: 27px;
+}
+
+/* PRODUCTS */
+#products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.product-card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 3px 12px #00000012;
+  transition: 0.3s;
+  text-align: left;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px #00000020;
+}
+
+.product-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.product-card h3 {
+  margin: 15px 0;
+  color: #333;
+}
+
+.product-card p {
+  color: #0758c9;
+  font-size: 19px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* BUTTONS */
+button {
+  background: #b00000;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: gold;
+  color: #780000;
+}
+
+/* CART AND POSTS */
+#cart {
+  background: #fff0e0;
+}
+
+.cart-item,
+.post-card {
+  background: white;
+  padding: 18px;
+  margin: 12px auto;
+  max-width: 550px;
+  border-radius: 12px;
+  border: 1px solid #e4c58b;
+}
+
+/* ADMIN */
+#admin {
+  background: #fff5e8;
+}
+
+#add-product input,
+#posts textarea {
+  padding: 12px;
+  margin: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+#post-text {
+  width: 90%;
+  max-width: 500px;
+  min-height: 90px;
+  padding: 12px;
+}
+
+/* FOOTER */
+footer {
+  background: #780000;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer h2 {
+  color: gold;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  header h1 {
+    font-size: 23px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 3px;
+  }
+
+  nav a {
+    padding: 9px;
+    font-size: 13px;
+  }
+
+  #home {
+    padding: 65px 20px;
+    text-align: center;
+  }
+
+  #home h2 {
+    font-size: 32px;
+  }
+
+  #home p {
+    font-size: 16px;
+  }
+
+  #products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .product-card {
+    padding: 9px;
+  }
+
+  .product-card img {
+    height: 130px;
+  }
+}
+/* Hide Admin Login from customers */
+#admin {
+  display: none !important;
+}
+
+
+#home h1 {
+  font-size: 42px;
+  margin: 15px 0;
+  color: white;
+}
+
+#categories {
+  background: #fffaf5;
+}
+
+.category-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+}
+
+.category-card {
+  background: white;
+  padding: 25px 10px;
+  border-radius: 12px;
+  border: 1px solid #f0d5a0;
+  font-size: 35px;
+  cursor: pointer;
+  box-shadow: 0 3px 10px #00000010;
+}
+
+.category-card h3 {
+  font-size: 15px;
+  color: #800000;
+  margin-top: 12px;
+}
+
+.category-card:hover {
+  background: #fff0d0;
+  transform: translateY(-4px);
+}

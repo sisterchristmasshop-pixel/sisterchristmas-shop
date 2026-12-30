@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | Sister Christmas Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎄 Sister Christmas Shop</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="posts.html">Posts</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://wa.me/251904806682">Chat 💬</a>
+  </nav>
+</header>
+
+<section id="shop">
+  <h2>Our Products 🛍️</h2>
+  <div id="products"></div>
+</section>
+
+<section id="add-product">
+  <h2>➕ Add New Product</h2>
+  <input type="text" id="product-name" placeholder="Product Name">
+  <input type="number" id="product-price" placeholder="Price in ETB">
+  <input type="file" id="product-image" accept="image/*">
+  <button onclick="addProduct()">Publish Product</button>
+</section>
+
+<section id="cart">
+  <h2>🛒 Shopping Cart</h2>
+  <div id="cart-items"></div>
+  <h3>Total: <span id="total">0</span> ETB</h3>
+  <button onclick="checkout()">Checkout</button>
+</section>
+
+<footer>
+  <p>© 2026 Sister Christmas Shop ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

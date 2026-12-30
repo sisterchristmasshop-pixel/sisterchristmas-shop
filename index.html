@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sister Christmas Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🎄 Sister Christmas Shop</h1>
+    <p>Everything You Love, All in One Shop!</p>
+
+    
+<nav>
+  <a href="index.html">Home</a>
+  <a href="shop.html">Shop</a>
+  <a href="posts.html">Posts</a>
+  <a href="contact.html">Contact</a>
+  <a href="https://wa.me/251904806682" target="_blank">
+    Chat 💬
+  </a>
+</nav>
+
+  </header>
+
+  <main>
+    
+<section id="home">
+  <h2>🎄 Merry Christmas!</h2>
+  <h1>Sister Christmas Shop</h1>
+  <p>Buy Smart, Gift Better! 🎁</p>
+  <p>Discover Amazing Products & Special Gifts.</p>
+  <a href="#shop">🛍️ Shop Now</a>
+</section>
+
+<section id="categories">
+  <h2>🎁 Shop by Category</h2>
+
+  <div class="category-container">
+    <div class="category-card">📱<h3>Electronics</h3></div>
+    <div class="category-card">👗<h3>Fashion</h3></div>
+    <div class="category-card">🛋️<h3>Home & Furniture</h3></div>
+    <div class="category-card">💄<h3>Beauty</h3></div>
+    <div class="category-card">🎁<h3>Christmas Gifts</h3></div>
+    <div class="category-card">👟<h3>Shoes</h3></div>
+  </div>
+</section>
+
+
+<section id="admin">
+    <h2>🔐 Admin Login</h2>
+
+  <input type="email" id="admin-email"
+    placeholder="Admin Email">
+
+  <input type="password" id="admin-password"
+    placeholder="Admin Password">
+
+  <button onclick="adminLogin()">Login</button>
+  <button onclick="adminLogout()">Logout</button>
+
+  <p id="admin-status">Not logged in</p>
+
+  <div id="add-product" hidden>
+    <h2>➕ Add New Product</h2>
+
+    <input type="text" id="product-name"
+      placeholder="Product Name">
+
+    <input type="number" id="product-price"
+      placeholder="Price in ETB">
+
+    <input type="file" id="product-image"
+      accept="image/*">
+
+    <button onclick="addProduct()">Publish Product</button>
+     </div>
+</section>
+
+    <section id="posts">
+      <h2>Latest Posts</h2>
+      <div id="posts-container"></div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2>Contact Us</h2>
+    <p>Welcome to Sister Christmas Shop ❤️</p>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
