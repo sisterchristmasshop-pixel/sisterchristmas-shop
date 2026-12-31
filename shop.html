@@ -45,12 +45,13 @@
   <p id="admin-status"></p>
 </section>
 
-<section id="add-product">
-  <h2>➕ Add New Product</h2>
-  <input type="text" id="product-name" placeholder="Product Name">
-  <input type="number" id="product-price" placeholder="Price in ETB">
-  <input type="file" id="product-image" accept="image/*">
-  <button onclick="addProduct()">Publish Product</button>
+<section id="admin-login">
+  <h2>🔐 Admin Login</h2>
+  <input type="email" id="admin-email" placeholder="Admin Email">
+  <input type="password" id="admin-password" placeholder="Admin Password">
+  <button onclick="adminLogin()">Login</button>
+  <button onclick="adminLogout()">Logout</button>
+  <p id="admin-status"></p>
 </section>
 
 <section id="cart">
