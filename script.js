@@ -14,6 +14,25 @@ const supabase = createClient(
 // ADMIN LOGIN
 let isAdmin = false;
 
+async function resetAdminPassword() {
+  const email = document.getElementById("admin-email").value.trim();
+
+  if (!email) {
+    alert("Enter your admin email first.");
+    return;
+  }
+
+  const { error } = await supabase.auth.resetPasswordForEmail(email, {
+    redirectTo: "https://kassahunyegetaneh-gif.github.io/sister-christmas-shop/"
+  });
+
+  if (error) {
+    alert(error.message);
+  } else {
+    alert("Password reset link sent. Check your email.");
+  }
+}
+
 async function adminLogin() {
   const email = document.getElementById("admin-email").value.trim();
   const password = document.getElementById("admin-password").value;
