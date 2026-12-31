@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | Sister Christmas Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🎄 Sister Christmas Shop</h1>
+    <p>Admin Dashboard</p>
+  </header>
+
+  <main>
+    <section id="admin">
+      <h2>🔐 Admin Login</h2>
+
+      <input type="email" id="admin-email"
+        placeholder="Admin Email">
+
+      <input type="password" id="admin-password"
+        placeholder="Admin Password">
+
+      <button onclick="adminLogin()">Login</button>
+      <button onclick="adminLogout()">Logout</button>
+      <button onclick="resetAdminPassword()">Forgot Password?</button>
+
+      <p id="admin-status">Not logged in</p>
+
+      <div id="add-product" hidden>
+        <h2>➕ Add New Product</h2>
+        <input type="text" id="product-name" placeholder="Product Name">
+        <input type="number" id="product-price" placeholder="Price in ETB">
+        <input type="file" id="product-image" accept="image/*">
+        <button onclick="addProduct()">Publish Product</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Our Products 🛍️</h2>
+      <div id="products"></div>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
