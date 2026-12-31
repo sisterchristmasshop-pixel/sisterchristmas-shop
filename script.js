@@ -23,7 +23,7 @@ async function resetAdminPassword() {
   }
 
   const { error } = await supabase.auth.resetPasswordForEmail(email, {
-    redirectTo: "https://kassahunyegetaneh-gif.github.io/sister-christmas-shop/"
+    redirectTo: "https://sisterchristmasshop-pixel.github.io/sisterchristmas-shop/"
   });
 
   if (error) {
